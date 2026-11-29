@@ -1,19 +1,19 @@
 {
- "version": "0.27.1",
- "published": "2026-11-22T14:15:00Z",
- "notes": "## What's new\n- Updates page: check for a newer TX, then download, check and unpack it in one click\n- Overview split into clear tabs: Scan results, Drives, Outside the scan, Auto-clean\n- Drive cards with ring gauges; one forecast note instead of one per drive\n- New scanning card with live counts; redesigned weekly auto-clean card\n\n## Fixes\n- Drive names keep their colon (C:)",
+ "version": "0.31.0",
+ "published": "2026-11-29T16:56:54Z",
+ "notes": "## What's new\n- Email cleanup: connect Gmail or another mailbox (IMAP, app password kept in memory only) and find big emails, newsletters and old promotions; anything you remove goes to the mailbox's own Trash\n- Email has its own collapsible menu in the navigation panel\n- Blurry photos: finds shaky and out-of-focus camera photos (nothing is preselected)\n- Chat apps: photos and files saved by WhatsApp Desktop and Telegram, including the folders the current WhatsApp uses\n- Scanning shows a percentage (from the second scan of the same folders)\n- Mail on this computer: shows Outlook and Thunderbird mail files and their size\n\n## Fixes\n- Photos that fail to open are always closed again, so they can be moved to the Safe Bin",
  "assets": [
   {
-   "name": "TX-Digital-Cleaner-Linux-0.27.1.tar.gz",
-   "size": 18527007,
-   "path": "files/0.27.1/TX-Digital-Cleaner-Linux-0.27.1.tar.gz",
-   "sha256": "d84cea18325f026dc85f2ebd0a994a12b50c704eea09efa5fbab9bf1c58bc989"
+   "name": "TX-Digital-Cleaner-Windows-0.31.0.zip",
+   "size": 15192946,
+   "path": "files/0.31.0/TX-Digital-Cleaner-Windows-0.31.0.zip",
+   "sha256": "04cf8b5242b50301d1b705e4e1464216ad7e02c7c9b31d197db079dbc0df2895"
   },
   {
-   "name": "TX-Digital-Cleaner-Windows-0.27.1.zip",
-   "size": 15128943,
-   "path": "files/0.27.1/TX-Digital-Cleaner-Windows-0.27.1.zip",
-   "sha256": "eb498c32e998838f6e54724742806966a068b145e99655de1c2b1e39cd9f6cb9"
+   "name": "TX-Digital-Cleaner-Linux-0.31.0.tar.gz",
+   "size": 18596139,
+   "path": "files/0.31.0/TX-Digital-Cleaner-Linux-0.31.0.tar.gz",
+   "sha256": "9dadd426fcd016d81c6c3da32c48cfca6a3b4397c04fc3209c175c5fba802155"
   }
  ]
 }
