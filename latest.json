@@ -1,25 +1,19 @@
 {
- "version": "0.32.0",
- "published": "2026-12-04T20:08:11Z",
- "notes": "## What's new\n- Mac: in-app updates. When a new version is out, TX downloads the signed Mac app, checks it's genuine and shows it in Finder with three short steps to replace the old one\n- The iPhone app is now on the App Store\n\n## Fixes\n- Update checks behave the same on Windows, Mac and Linux",
+ "version": "0.32.1",
+ "published": "2026-12-04T23:59:12Z",
+ "notes": "## What's new\n- New app icon with the name TX Digital Cleaner, so it's easier to spot on your taskbar and desktop",
  "assets": [
   {
-   "name": "TX-Digital-Cleaner-Windows-0.32.0.zip",
-   "size": 15197406,
-   "path": "files/0.32.0/TX-Digital-Cleaner-Windows-0.32.0.zip",
-   "sha256": "349978c378d8aebd903db9e9d4ade56ca902dffac3e6c0f0666216206eefd239"
+   "name": "TX-Digital-Cleaner-Windows-0.32.1.zip",
+   "size": 15268283,
+   "path": "files/0.32.1/TX-Digital-Cleaner-Windows-0.32.1.zip",
+   "sha256": "7994a6b543297f08f5399aa0b09d9667bbad81ee67939d86c398b48976acd4f1"
   },
   {
-   "name": "TX-Digital-Cleaner-Linux-0.32.0.tar.gz",
-   "size": 14690649,
-   "path": "files/0.32.0/TX-Digital-Cleaner-Linux-0.32.0.tar.gz",
-   "sha256": "e7cc960bcb764656e31ce1ef011e49f61b0c767ab8c125f2ad09ca41fccf73c4"
-  },
-  {
-   "name": "TX-Digital-Cleaner-Mac-0.32.0.zip",
-   "size": 8463352,
-   "path": "files/0.32.0/TX-Digital-Cleaner-Mac-0.32.0.zip",
-   "sha256": "4b114f8e8d71c008548feb7bf4da4e6abf28d382633bc876d5d4ebecdfe618de"
+   "name": "TX-Digital-Cleaner-Linux-0.32.1.tar.gz",
+   "size": 14753093,
+   "path": "files/0.32.1/TX-Digital-Cleaner-Linux-0.32.1.tar.gz",
+   "sha256": "054819d9f9d520c37adc2b396be11971f62bc63ece13dc21f6a11952795e1acc"
   }
  ]
 }
