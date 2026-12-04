@@ -1,19 +1,25 @@
 {
- "version": "0.31.0",
- "published": "2026-11-29T16:56:54Z",
- "notes": "## What's new\n- Email cleanup: connect Gmail or another mailbox (IMAP, app password kept in memory only) and find big emails, newsletters and old promotions; anything you remove goes to the mailbox's own Trash\n- Email has its own collapsible menu in the navigation panel\n- Blurry photos: finds shaky and out-of-focus camera photos (nothing is preselected)\n- Chat apps: photos and files saved by WhatsApp Desktop and Telegram, including the folders the current WhatsApp uses\n- Scanning shows a percentage (from the second scan of the same folders)\n- Mail on this computer: shows Outlook and Thunderbird mail files and their size\n\n## Fixes\n- Photos that fail to open are always closed again, so they can be moved to the Safe Bin",
+ "version": "0.32.0",
+ "published": "2026-12-04T20:08:11Z",
+ "notes": "## What's new\n- Mac: in-app updates. When a new version is out, TX downloads the signed Mac app, checks it's genuine and shows it in Finder with three short steps to replace the old one\n- The iPhone app is now on the App Store\n\n## Fixes\n- Update checks behave the same on Windows, Mac and Linux",
  "assets": [
   {
-   "name": "TX-Digital-Cleaner-Windows-0.31.0.zip",
-   "size": 15192946,
-   "path": "files/0.31.0/TX-Digital-Cleaner-Windows-0.31.0.zip",
-   "sha256": "04cf8b5242b50301d1b705e4e1464216ad7e02c7c9b31d197db079dbc0df2895"
+   "name": "TX-Digital-Cleaner-Windows-0.32.0.zip",
+   "size": 15197406,
+   "path": "files/0.32.0/TX-Digital-Cleaner-Windows-0.32.0.zip",
+   "sha256": "349978c378d8aebd903db9e9d4ade56ca902dffac3e6c0f0666216206eefd239"
   },
   {
-   "name": "TX-Digital-Cleaner-Linux-0.31.0.tar.gz",
-   "size": 18596139,
-   "path": "files/0.31.0/TX-Digital-Cleaner-Linux-0.31.0.tar.gz",
-   "sha256": "9dadd426fcd016d81c6c3da32c48cfca6a3b4397c04fc3209c175c5fba802155"
+   "name": "TX-Digital-Cleaner-Linux-0.32.0.tar.gz",
+   "size": 14690649,
+   "path": "files/0.32.0/TX-Digital-Cleaner-Linux-0.32.0.tar.gz",
+   "sha256": "e7cc960bcb764656e31ce1ef011e49f61b0c767ab8c125f2ad09ca41fccf73c4"
+  },
+  {
+   "name": "TX-Digital-Cleaner-Mac-0.32.0.zip",
+   "size": 8463352,
+   "path": "files/0.32.0/TX-Digital-Cleaner-Mac-0.32.0.zip",
+   "sha256": "4b114f8e8d71c008548feb7bf4da4e6abf28d382633bc876d5d4ebecdfe618de"
   }
  ]
 }
