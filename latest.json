@@ -1,25 +1,25 @@
 {
- "version": "0.32.1",
- "published": "2026-12-04T23:59:12Z",
- "notes": "## What's new\n- New app icon with the name TX Digital Cleaner, so it's easier to spot on your taskbar and desktop",
+ "version": "0.34.3",
+ "published": "2026-12-11T00:00:54Z",
+ "notes": "TX Digital Cleaner 0.34.3 for Windows, Mac and Linux\n\n- Safety check on every item. Each file is labelled \"Safe to delete\" (no app or feature is affected) or \"Check first\", with the reason. Program files and anything inside an app's own folders are never marked safe, even when they are exact duplicates. Only safe items are preselected.\n- Safety report on the Overview: how much is safe to delete and how much to check first, for every category, in one table.\n- Move to another drive: free up space by moving big files to another internal drive, a USB stick or an external disk. Each file is copied and checked before the original is removed, folders are kept, and a list of what went where is saved with them.\n- Asks before deleting, then shows progress with a Stop button.\n- New look: a clearer menu with folding sections, tables in every list (name, safety, last changed, size), filters for Safe to delete / Check first, and a Light / Dark / Auto switch.\n- Opens in its own window, with Desktop and Start menu shortcuts. On Windows it installs with a setup wizard.\n- Scan time reads like a clock (4 min 53 s).\n- 7-day free trial, then TX Pro (US$2.99 a month or US$24.99 a year, up to 3 devices).",
  "assets": [
   {
-   "name": "TX-Digital-Cleaner-Windows-0.32.1.zip",
-   "size": 15268283,
-   "path": "files/0.32.1/TX-Digital-Cleaner-Windows-0.32.1.zip",
-   "sha256": "7994a6b543297f08f5399aa0b09d9667bbad81ee67939d86c398b48976acd4f1"
+   "name": "TX-Digital-Cleaner-Windows-0.34.3.zip",
+   "size": 18352020,
+   "path": "files/0.34.3/TX-Digital-Cleaner-Windows-0.34.3.zip",
+   "sha256": "716fd05606479860749d011b76294062ff904ac5878590c4916f9ee84e1d09e4"
   },
   {
-   "name": "TX-Digital-Cleaner-Linux-0.32.1.tar.gz",
-   "size": 14753093,
-   "path": "files/0.32.1/TX-Digital-Cleaner-Linux-0.32.1.tar.gz",
-   "sha256": "054819d9f9d520c37adc2b396be11971f62bc63ece13dc21f6a11952795e1acc"
+   "name": "TX-Digital-Cleaner-Windows-Setup-0.34.3.exe",
+   "size": 10855120,
+   "path": "files/0.34.3/TX-Digital-Cleaner-Windows-Setup-0.34.3.exe",
+   "sha256": "51aa99714882caf1812a7a41077874fadb63b74bb5bfc8293a84e127cd5f9e18"
   },
   {
-   "name": "TX-Digital-Cleaner-Mac-0.32.1.zip",
-   "size": 8575639,
-   "path": "files/0.32.1/TX-Digital-Cleaner-Mac-0.32.1.zip",
-   "sha256": "eb77949f37849866a5851b4edfbde2b1f2fb45f68097bf5c6bb51266a5fb4283"
+   "name": "TX-Digital-Cleaner-Linux-0.34.3.tar.gz",
+   "size": 14804513,
+   "path": "files/0.34.3/TX-Digital-Cleaner-Linux-0.34.3.tar.gz",
+   "sha256": "e0cb14b22c18775dd48316c97d729544f261fca95e5ca19d1d47f7b336cf919a"
   }
  ]
 }
